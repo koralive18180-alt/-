@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرسوم البيانية - مشروع الرياضيات</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+    body {
+        background: #080808;
+        color: white;
+        text-align: center;
+        font-family: 'Tajawal', sans-serif;
+        padding: 30px;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+    h1 { color: gold; font-size: 2.2rem; }
+    p { font-size: 1.2rem; max-width: 600px; line-height: 1.6; }
+    .graph-container {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 30px;
+        border-radius: 20px;
+        border: 1px dashed gold;
+        margin: 20px 0;
+    }
+    svg {
+        filter: drop-shadow(0 0 8px gold);
+    }
+    button {
+        padding: 15px 40px;
+        font-size: 1.2rem;
+        background: gold;
+        color: black;
+        border: none;
+        border-radius: 50px;
+        font-weight: bold;
+        cursor: pointer;
+        font-family: 'Tajawal';
+        margin-top: 20px;
+    }
+    a { text-decoration: none; }
+</style>
+</head>
+
+<body>
+
+    <h1>التمثيل البياني</h1>
+
+    <div class="graph-container">
+        <p>يظهر شكل الدالة التربيعية على هيئة <b>قطع مكافئ</b> (Parabola).</p>
+        
+        <svg width="250" height="200" viewBox="0 0 250 200">
+            <!-- المحاور -->
+            <line x1="125" y1="0" x2="125" y2="200" stroke="#333" stroke-width="2" />
+            <line x1="0" y1="180" x2="250" y2="180" stroke="#333" stroke-width="2" />
+            <!-- المنحنى -->
+            <path d="M 20 180 Q 125 -50 230 180" stroke="gold" stroke-width="4" fill="none"/>
+        </svg>
+    </div>
+
+    <p>
+        إذا كانت قيمة <span style="color:gold; font-weight:bold;">a</span> موجبة يكون المنحنى مفتوحاً <b>للأعلى</b>،<br>
+        وإذا كانت سالبة يكون مفتوحاً <b>للأسفل</b>.
+    </p>
+
+    <a href="quiz.html">
+        <button>انتقل إلى الأسئلة</button>
+    </a>
+
+</body>
+</html>

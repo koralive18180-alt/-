@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شرح الدوال التربيعية</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+    body {
+        background: #080808;
+        color: white;
+        font-family: 'Tajawal', sans-serif;
+        padding: 20px;
+        line-height: 1.8;
+        max-width: 800px;
+        margin: auto;
+    }
+    h1, h2 { color: gold; text-align: center; }
+    .box {
+        background: #111;
+        padding: 20px;
+        border-radius: 15px;
+        margin: 15px 0;
+        border-right: 5px solid gold;
+    }
+    .eq {
+        background: black;
+        color: #00ffcc;
+        text-align: center;
+        padding: 15px;
+        margin: 15px 0;
+        font-family: monospace;
+        font-size: 1.2rem;
+        border-radius: 8px;
+        direction: ltr;
+    }
+    ul { list-style-type: square; }
+    button {
+        display: block;
+        width: 200px;
+        margin: 30px auto;
+        padding: 15px;
+        background: gold;
+        color: black;
+        border: none;
+        border-radius: 50px;
+        font-weight: bold;
+        font-family: 'Tajawal';
+        cursor: pointer;
+    }
+    a { text-decoration: none; }
+</style>
+</head>
+
+<body>
+
+<h1>شرح الدوال التربيعية</h1>
+
+<div class="box">
+    <h2>تعريف الدالة التربيعية</h2>
+    <p>هي دالة يكون أعلى أس فيها هو 2، وتمثل بيانياً بمنحنى يسمى القطع المكافئ.</p>
+    <div class="eq">f(x) = ax² + bx + c</div>
+    <ul>
+        <li><b style="color:gold">a</b> يحدد اتجاه الفتحة</li>
+        <li><b style="color:gold">b</b> يؤثر على موقع رأس المنحنى</li>
+        <li><b style="color:gold">c</b> نقطة التقاطع مع محور Y</li>
+    </ul>
+</div>
+
+<div class="box">
+    <h2>خصائص الدالة</h2>
+    <ul>
+        <li>لها رأس يمثل أعلى أو أدنى نقطة.</li>
+        <li>لها محور تماثل يقسمها لنصفين متطابقين.</li>
+        <li>تكون مفتوحة للأعلى إذا كانت a موجبة، وللأسفل إذا كانت a سالبة.</li>
+    </ul>
+</div>
+
+<div class="box">
+    <h2>محور التماثل</h2>
+    <p>القانون المستخدم لإيجاد محور التماثل:</p>
+    <div class="eq">x = -b / (2a)</div>
+</div>
+
+<div class="box">
+    <h2>أمثلة توضيحية</h2>
+    <div class="eq">f(x) = x²</div>
+    <p>بما أن المعامل موجب، الفتحة تكون <b>للأعلى</b>.</p>
+
+    <div class="eq">f(x) = -x²</div>
+    <p>بما أن المعامل سالب، الفتحة تكون <b>للأسفل</b>.</p>
+</div>
+
+<a href="graph.html"><button>الانتقال للرسوم البيانية</button></a>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بنك الأسئلة - الدالة التربيعية</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        background-color: #080808;
+        color: white;
+        font-family: 'Tajawal', sans-serif;
+        padding: 20px;
+        line-height: 1.6;
+    }
+    h1 {
+        color: gold;
+        text-align: center;
+        border-bottom: 2px solid gold;
+        padding-bottom: 10px;
+    }
+    .q {
+        background: #111;
+        padding: 20px;
+        border-radius: 12px;
+        margin: 15px 0;
+        border: 1px solid #333;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    }
+    p {
+        font-size: 1.2em;
+        margin-bottom: 15px;
+    }
+    button {
+        background: gold;
+        color: black;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    button:hover {
+        background: #ffd700;
+        opacity: 0.9;
+    }
+    .ans {
+        display: none;
+        color: #00ffcc;
+        margin-top: 15px;
+        font-weight: bold;
+        padding: 10px;
+        border-right: 4px solid #00ffcc;
+        background: rgba(0, 255, 204, 0.05);
+    }
+</style>
+<script>
+    function show(id) {
+        var element = document.getElementById(id);
+        if (element.style.display === 'block') {
+            element.style.display = 'none';
+        } else {
+            element.style.display = 'block';
+        }
+    }
+</script>
+</head>
+<body>
+
+<h1>بنك أسئلة الدالة التربيعية</h1>
+
+<div class="q">
+    <p>1) ما شكل الدالة التربيعية؟</p>
+    <button onclick="show('a1')">إظهار الحل</button>
+    <div id="a1" class="ans">القطع المكافئ</div>
+</div>
+
+<div class="q">
+    <p>2) متى تكون فتحة المنحنى للأعلى؟</p>
+    <button onclick="show('a2')">إظهار الحل</button>
+    <div id="a2" class="ans">إذا كانت قيمة معامل الترببع (a) موجبة</div>
+</div>
+
+<div class="q">
+    <p>3) متى تكون فتحة المنحنى للأسفل؟</p>
+    <button onclick="show('a3')">إظهار الحل</button>
+    <div id="a3" class="ans">إذا كانت قيمة معامل التربيع (a) سالبة</div>
+</div>
+
+<div class="q">
+    <p>4) ما قانون محور التماثل؟</p>
+    <button onclick="show('a4')">إظهار الحل</button>
+    <div id="a4" class="ans">x = -b / (2a)</div>
+</div>
+
+<div class="q">
+    <p>5) ماذا يمثل الثابت c في الصيغة العامة؟</p>
+    <button onclick="show('a5')">إظهار الحل</button>
+    <div id="a5" class="ans">نقطة التقاطع مع محور Y (المقطع الصادي)</div>
+</div>
+
+<div class="q">
+    <p>6) ما اسم نقطة التحول في المنحنى (أعلى أو أدنى نقطة)؟</p>
+    <button onclick="show('a6')">إظهار الحل</button>
+    <div id="a6" class="ans">رأس القطع (Vertex)</div>
+</div>
+
+<div class="q">
+    <p>7) هل الدالة التربيعية تمثل خطاً مستقيماً؟</p>
+    <button onclick="show('a7')">إظهار الحل</button>
+    <div id="a7" class="ans">لا، تمثل منحنى (قطع مكافئ)</div>
+</div>
+
+</body>
+</html>
